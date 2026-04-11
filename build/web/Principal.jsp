@@ -18,14 +18,12 @@
         <h1>Gestion De Empleados </h1>
         <div clas="mantenimiento">
             <h2>Mantenimiento De Usuario</h2>
-              <ol>
+                <ol>
                 <li>Agregar Empleado </li>
                 <li>Consultar Usuario</li>
                 <li>Solicitudes</li>
                 </ol>
-            <button type="submit" name="action" value="gestion" >
-                Entrar
-                </button>          
+            <a href="HerramientasUsuarios.jsp" class="botonherramientas"> herramientas</a>          
         </div>
         
         <div clas="mantenimiento">
